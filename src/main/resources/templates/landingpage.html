@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dopta - Adopta un animal de tu pueblo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Mulish:wght@600;700;900&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+
+<body>
+
+    <header class="cabecera">
+        <div class="contenedor">
+            <a class="logo" href="#inicio">Dopta</a>
+            <nav class="menu" aria-label="Principal">
+                <a href="#animales">Animales</a>
+                <a href="#como-funciona">Cómo funciona</a>
+                <a href="#contacto">Contacto</a>
+                <a class="boton-adopta" href="#animales">Adopta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+            <div class="contenedor">
+                <div>
+                    <h1>Hay un animal de tu pueblo esperando un hogar</h1>
+                    <p>Dopta conecta a las protectoras y los ayuntamientos del entorno rural con las personas que
+                        quieren adoptar.</p>
+                    <a class="boton-quiero" href="#animales">Quiero adoptar</a>
+                </div>
+                <div class="hero-visual" role="img" aria-label="Huella de animal">🐾</div>
+            </div>
+        </section>
+
+        <!-- Cifras de ejemplo: sustitúyelas por las reales -->
+        <section class="datos" aria-label="Dopta en cifras">
+            <div class="contenedor">
+                <div class="dato"><strong>120</strong><span>animales adoptados</span></div>
+                <div class="dato"><strong>15</strong><span>protectoras</span></div>
+                <div class="dato"><strong>40</strong><span>municipios</span></div>
+                <div class="dato"><strong>35</strong><span>alertas atendidas</span></div>
+            </div>
+        </section>
+
+        <section class="seccion" id="animales">
+            <div class="contenedor">
+                <h2>Ellos buscan casa</h2>
+                <!-- Sustituye cada .foto por un <img> con la foto del animal -->
+                <div class="mascotas">
+                    <article class="mascota">
+                        <div class="foto" role="img" aria-label="Perro">🐶</div>
+                        <h3>Toby</h3>
+                        <p>Perro mestizo de 3 años. Sociable, tranquilo y muy bueno con los niños.</p>
+                        <a class="boton-conocer" href="#">Conocer más</a>
+                    </article>
+                    <article class="mascota">
+                        <div class="foto" role="img" aria-label="Gato">🐱</div>
+                        <h3>Luna</h3>
+                        <p>Gata de 2 años, cariñosa y juguetona. Ideal para vivir en un piso o en una casa.</p>
+                        <a class="boton-conocer" href="#">Conocer más</a>
+                    </article>
+                    <article class="mascota">
+                        <div class="foto" role="img" aria-label="Conejo">🐰</div>
+                        <h3>Nube</h3>
+                        <p>Conejo de 1 año, curioso y muy dócil. Necesita espacio para correr.</p>
+                        <a class="boton-conocer" href="#">Conocer más</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" id="como-funciona">
+            <div class="contenedor">
+                <h2>Adoptar es muy sencillo</h2>
+                <div class="pasos">
+                    <div class="paso">
+                        <div class="numero">1</div>
+                        <h3>Crea tu cuenta</h3>
+                        <p>Regístrate con tus datos para poder consultar los animales y enviar solicitudes.</p>
+                    </div>
+                    <div class="paso">
+                        <div class="numero">2</div>
+                        <h3>Elige a tu animal</h3>
+                        <p>Mira las fichas de los animales disponibles y encuentra al que mejor encaje contigo.</p>
+                    </div>
+                    <div class="paso">
+                        <div class="numero">3</div>
+                        <h3>Solicita la adopción</h3>
+                        <p>La protectora revisa tu solicitud y acuerda contigo una cita para conocerlo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Olas -->
+        <div class="fondo-blanco">
+            <svg class="ola" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,50 C300,115 700,0 1000,45 C1200,75 1340,70 1440,40 L1440,110 L0,110 Z" fill="#C2DFCE" />
+            </svg>
+        </div>
+        <div class="fondo-menta">
+            <svg class="ola" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,60 C240,0 560,110 900,55 C1120,20 1300,15 1440,55 L1440,110 L0,110 Z" fill="#1B432E" />
+            </svg>
+        </div>
+
+        <section class="formulario" id="contacto">
+            <div class="contenedor">
+                <div class="texto">
+                    <h2>Cuéntanos qué animal buscas</h2>
+                    <p>Déjanos tus datos y te avisaremos cuando llegue a una protectora cercana un animal que encaje
+                        contigo.</p>
+                </div>
+                <form action="#" method="post">
+                    <input type="text" name="nombre" placeholder="Tu nombre" aria-label="Tu nombre">
+                    <input type="email" name="email" placeholder="Tu correo electrónico"
+                        aria-label="Tu correo electrónico">
+                    <textarea name="mensaje" placeholder="¿Qué tipo de animal buscas?"
+                        aria-label="¿Qué tipo de animal buscas?"></textarea>
+                    <button type="submit">Darle un hogar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="piecera">
+        <div class="contenedor">
+            <div>
+                <a class="logo" href="#inicio">Dopta</a>
+                <p class="frase">Cada animal merece un hogar, también en el pueblo.</p>
+            </div>
+            <div class="info">
+                <p>Plataforma de adopción para el entorno rural</p>
+                <a class="correo" href="mailto:contacto@dopta.es">contacto@dopta.es</a>
+            </div>
+            <p class="copyright">© 2026 Dopta. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
